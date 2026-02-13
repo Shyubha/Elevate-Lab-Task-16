@@ -1,0 +1,13 @@
+TASK 16: Time Series Forecasting
+
+Objective: To analyze historical sales data and predict future sales
+using time series forecasting techniques.
+
+Steps Performed: 1. Converted date column into datetime format. 2.
+Aggregated sales monthly. 3. Visualized trend and checked seasonality.
+4. Split data into time-based train and test sets. 5. Applied
+Exponential Smoothing model. 6. Evaluated performance using MAE and
+MAPE. 7. Forecasted next 6 months sales. 8. Exported results to CSV.
+
+Business Insight: Forecasting helps businesses plan inventory,
+budgeting, and future growth strategies.
